@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="700" viewBox="0 0 1000 700">
+<rect x="0" y="0" width="1000" height="700" fill="#ffffff" stroke="#bfcdbf"/>
+<text x="35" y="40" font-family="Arial, sans-serif" font-size="23" fill="#243c35">Sticky notes | Class diagram</text>
+<text x="35" y="68" font-family="Arial, sans-serif" font-size="12" fill="#243c35">UML class relationships with a separate dependency view for function-based views.</text>
+<line x1="35" y1="85" x2="965" y2="85" stroke="#496158"/>
+<rect x="80" y="120" width="310" height="69" fill="#f5f7f2" stroke="#bfcdbf"/>
+<text x="92" y="147" font-family="Arial, sans-serif" font-size="15" fill="#243c35">django.db.models.Model</text>
+<line x1="80" y1="158" x2="390" y2="158" stroke="#496158"/>
+<text x="92" y="180" font-family="Arial, sans-serif" font-size="12" fill="#243c35">&lt;&lt;framework class&gt;&gt;</text>
+<rect x="610" y="120" width="310" height="69" fill="#f5f7f2" stroke="#bfcdbf"/>
+<text x="622" y="147" font-family="Arial, sans-serif" font-size="15" fill="#243c35">django.forms.ModelForm</text>
+<line x1="610" y1="158" x2="920" y2="158" stroke="#496158"/>
+<text x="622" y="180" font-family="Arial, sans-serif" font-size="12" fill="#243c35">&lt;&lt;framework class&gt;&gt;</text>
+<rect x="80" y="280" width="310" height="165" fill="#f5f7f2" stroke="#bfcdbf"/>
+<text x="92" y="307" font-family="Arial, sans-serif" font-size="15" fill="#243c35">Note</text>
+<line x1="80" y1="318" x2="390" y2="318" stroke="#496158"/>
+<text x="92" y="340" font-family="Arial, sans-serif" font-size="12" fill="#243c35">+ id: BigAutoField [primary key]</text>
+<text x="92" y="364" font-family="Arial, sans-serif" font-size="12" fill="#243c35">+ title: CharField [max_length=255]</text>
+<text x="92" y="388" font-family="Arial, sans-serif" font-size="12" fill="#243c35">+ content: TextField [required]</text>
+<text x="92" y="412" font-family="Arial, sans-serif" font-size="12" fill="#243c35">+ __str__(): str</text>
+<text x="92" y="436" font-family="Arial, sans-serif" font-size="12" fill="#243c35">Meta.ordering = ["-pk"]</text>
+<rect x="610" y="280" width="310" height="141" fill="#f5f7f2" stroke="#bfcdbf"/>
+<text x="622" y="307" font-family="Arial, sans-serif" font-size="15" fill="#243c35">NoteForm</text>
+<line x1="610" y1="318" x2="920" y2="318" stroke="#496158"/>
+<text x="622" y="340" font-family="Arial, sans-serif" font-size="12" fill="#243c35">Meta.model = Note</text>
+<text x="622" y="364" font-family="Arial, sans-serif" font-size="12" fill="#243c35">Meta.fields = [title, content]</text>
+<text x="622" y="388" font-family="Arial, sans-serif" font-size="12" fill="#243c35">Inherited: is_valid(), save()</text>
+<text x="622" y="412" font-family="Arial, sans-serif" font-size="12" fill="#243c35">Required fields; trims whitespace</text>
+<line x1="235" y1="280" x2="235" y2="204" stroke="#496158"/>
+<line x1="235" y1="189" x2="226" y2="204" stroke="#496158"/>
+<line x1="235" y1="189" x2="244" y2="204" stroke="#496158"/>
+<line x1="226" y1="204" x2="244" y2="204" stroke="#496158"/>
+<line x1="765" y1="280" x2="765" y2="204" stroke="#496158"/>
+<line x1="765" y1="189" x2="756" y2="204" stroke="#496158"/>
+<line x1="765" y1="189" x2="774" y2="204" stroke="#496158"/>
+<line x1="756" y1="204" x2="774" y2="204" stroke="#496158"/>
+<line x1="610" y1="340" x2="390" y2="340" stroke="#496158" stroke-dasharray="4 3"/>
+<line x1="390" y1="340" x2="397.20357681882143" y2="343.4797242728898" stroke="#496158"/>
+<line x1="390" y1="340" x2="397.20357681882143" y2="336.5202757271102" stroke="#496158"/>
+<text x="397" y="333" font-family="Arial, sans-serif" font-size="11" fill="#243c35">binds / validates</text>
+<rect x="280" y="520" width="440" height="93" fill="#f5f7f2" stroke="#bfcdbf"/>
+<text x="292" y="547" font-family="Arial, sans-serif" font-size="15" fill="#243c35">&lt;&lt;module&gt;&gt; notes.views</text>
+<line x1="280" y1="558" x2="720" y2="558" stroke="#496158"/>
+<text x="292" y="580" font-family="Arial, sans-serif" font-size="12" fill="#243c35">note_list(), note_detail(), note_create()</text>
+<text x="292" y="604" font-family="Arial, sans-serif" font-size="12" fill="#243c35">note_update(), note_delete()</text>
+<line x1="330" y1="520" x2="290" y2="445" stroke="#496158" stroke-dasharray="4 3"/>
+<line x1="290" y1="445" x2="290.31957355630726" y2="452.99361449796703" stroke="#496158"/>
+<line x1="290" y1="445" x2="296.4602634496423" y2="449.7185798881884" stroke="#496158"/>
+<line x1="680" y1="520" x2="750" y2="421" stroke="#496158" stroke-dasharray="4 3"/>
+<line x1="750" y1="421" x2="742.9999231523252" y2="424.8728444490642" stroke="#496158"/>
+<line x1="750" y1="421" x2="748.6823857265781" y2="428.890747279344" stroke="#496158"/>
+<text x="40" y="650" font-family="Arial, sans-serif" font-size="12" fill="#243c35">Hollow triangle = inheritance. Dashed arrow = dependency. + = public member.</text>
+<text x="40" y="675" font-family="Arial, sans-serif" font-size="12" fill="#243c35">Views are functions, not classes. SQLite persistence is provided through Django ORM.</text>
+</svg>

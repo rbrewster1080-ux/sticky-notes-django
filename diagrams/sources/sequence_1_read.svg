@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="700" viewBox="0 0 1000 700">
+<rect x="0" y="0" width="1000" height="700" fill="#ffffff" stroke="#bfcdbf"/>
+<text x="35" y="40" font-family="Arial, sans-serif" font-size="23" fill="#243c35">Sticky notes | Sequence 1: read</text>
+<text x="35" y="68" font-family="Arial, sans-serif" font-size="12" fill="#243c35">Time flows downward. Solid arrows are requests/calls; dashed arrows are returns/responses.</text>
+<line x1="35" y1="85" x2="965" y2="85" stroke="#496158"/>
+<rect x="10" y="105" width="130" height="38" fill="#f5f7f2" stroke="#bfcdbf"/>
+<text x="15" y="129" font-family="Arial, sans-serif" font-size="11" fill="#243c35">Browser</text>
+<line x1="75" y1="143" x2="75" y2="610" stroke="#496158" stroke-dasharray="4 3"/>
+<rect x="180" y="105" width="130" height="38" fill="#f5f7f2" stroke="#bfcdbf"/>
+<text x="185" y="129" font-family="Arial, sans-serif" font-size="11" fill="#243c35">URL + middleware</text>
+<line x1="245" y1="143" x2="245" y2="610" stroke="#496158" stroke-dasharray="4 3"/>
+<rect x="360" y="105" width="130" height="38" fill="#f5f7f2" stroke="#bfcdbf"/>
+<text x="365" y="129" font-family="Arial, sans-serif" font-size="11" fill="#243c35">View</text>
+<line x1="425" y1="143" x2="425" y2="610" stroke="#496158" stroke-dasharray="4 3"/>
+<rect x="560" y="105" width="130" height="38" fill="#f5f7f2" stroke="#bfcdbf"/>
+<text x="565" y="129" font-family="Arial, sans-serif" font-size="11" fill="#243c35">Form / template</text>
+<line x1="625" y1="143" x2="625" y2="610" stroke="#496158" stroke-dasharray="4 3"/>
+<rect x="800" y="105" width="130" height="38" fill="#f5f7f2" stroke="#bfcdbf"/>
+<text x="805" y="129" font-family="Arial, sans-serif" font-size="11" fill="#243c35">Note ORM / SQLite</text>
+<line x1="865" y1="143" x2="865" y2="610" stroke="#496158" stroke-dasharray="4 3"/>
+<line x1="75" y1="180" x2="245" y2="180" stroke="#496158"/>
+<line x1="245" y1="180" x2="237.7964231811786" y2="176.52027572711015" stroke="#496158"/>
+<line x1="245" y1="180" x2="237.7964231811786" y2="183.47972427288985" stroke="#496158"/>
+<text x="82" y="173" font-family="Arial, sans-serif" font-size="11" fill="#243c35">GET / or /notes/&lt;id&gt;/</text>
+<line x1="245" y1="225" x2="425" y2="225" stroke="#496158"/>
+<line x1="425" y1="225" x2="417.79642318117857" y2="221.52027572711015" stroke="#496158"/>
+<line x1="425" y1="225" x2="417.79642318117857" y2="228.47972427288985" stroke="#496158"/>
+<text x="252" y="218" font-family="Arial, sans-serif" font-size="11" fill="#243c35">note_list / note_detail</text>
+<line x1="425" y1="270" x2="865" y2="270" stroke="#496158"/>
+<line x1="865" y1="270" x2="857.7964231811786" y2="266.5202757271102" stroke="#496158"/>
+<line x1="865" y1="270" x2="857.7964231811786" y2="273.4797242728898" stroke="#496158"/>
+<text x="432" y="263" font-family="Arial, sans-serif" font-size="11" fill="#243c35">all() / get_object_or_404(Note, pk)</text>
+<line x1="865" y1="315" x2="425" y2="315" stroke="#496158" stroke-dasharray="4 3"/>
+<line x1="425" y1="315" x2="432.20357681882143" y2="318.4797242728898" stroke="#496158"/>
+<line x1="425" y1="315" x2="432.20357681882143" y2="311.5202757271102" stroke="#496158"/>
+<text x="432" y="308" font-family="Arial, sans-serif" font-size="11" fill="#243c35">notes / note</text>
+<line x1="425" y1="360" x2="625" y2="360" stroke="#496158"/>
+<line x1="625" y1="360" x2="617.7964231811786" y2="356.5202757271102" stroke="#496158"/>
+<line x1="625" y1="360" x2="617.7964231811786" y2="363.4797242728898" stroke="#496158"/>
+<text x="432" y="353" font-family="Arial, sans-serif" font-size="11" fill="#243c35">render list / detail with context</text>
+<line x1="625" y1="405" x2="425" y2="405" stroke="#496158" stroke-dasharray="4 3"/>
+<line x1="425" y1="405" x2="432.20357681882143" y2="408.4797242728898" stroke="#496158"/>
+<line x1="425" y1="405" x2="432.20357681882143" y2="401.5202757271102" stroke="#496158"/>
+<text x="432" y="398" font-family="Arial, sans-serif" font-size="11" fill="#243c35">HTML (extends base.html)</text>
+<line x1="425" y1="450" x2="75" y2="450" stroke="#496158" stroke-dasharray="4 3"/>
+<line x1="75" y1="450" x2="82.20357681882142" y2="453.4797242728898" stroke="#496158"/>
+<line x1="75" y1="450" x2="82.20357681882142" y2="446.5202757271102" stroke="#496158"/>
+<text x="82" y="443" font-family="Arial, sans-serif" font-size="11" fill="#243c35">200 HTML response</text>
+<rect x="310" y="495" width="620" height="80" fill="#f5f7f2" stroke="#bfcdbf"/>
+<text x="325" y="520" font-family="Arial, sans-serif" font-size="13" fill="#243c35">Alternative: unknown ID -&gt; 404; no data changes.</text>
+<text x="325" y="549" font-family="Arial, sans-serif" font-size="13" fill="#243c35">Empty list -&gt; 200 HTML with "Your board is ready."</text>
+<text x="40" y="655" font-family="Arial, sans-serif" font-size="12" fill="#243c35">CSS is requested separately at /static/notes/styles.css and served by runserver in development.</text>
+</svg>

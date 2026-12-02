@@ -1,0 +1,6 @@
+{% extends 'notes/base.html' %}
+{% block title %}Delete note{% endblock %}
+{% block content %}
+<div class="form-panel"><p class="eyebrow">ONE LAST CHECK</p><h1>Delete this note?</h1><p>“{{ note.title }}” will be permanently removed.</p>
+<form method="post">{% csrf_token %}<div class="actions"><button class="danger" type="submit">Yes, delete note</button><a href="{% url 'notes:detail' note.pk %}">Keep note</a></div></form></div>
+{% endblock %}

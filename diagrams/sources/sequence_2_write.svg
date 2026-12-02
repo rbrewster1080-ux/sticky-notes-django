@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="700" viewBox="0 0 1000 700">
+<rect x="0" y="0" width="1000" height="700" fill="#ffffff" stroke="#bfcdbf"/>
+<text x="35" y="40" font-family="Arial, sans-serif" font-size="23" fill="#243c35">Sticky notes | Sequence 2: create and edit</text>
+<text x="35" y="68" font-family="Arial, sans-serif" font-size="12" fill="#243c35">GET shows a blank or prefilled form. This sequence follows the submitted POST.</text>
+<line x1="35" y1="85" x2="965" y2="85" stroke="#496158"/>
+<rect x="10" y="105" width="130" height="38" fill="#f5f7f2" stroke="#bfcdbf"/>
+<text x="15" y="129" font-family="Arial, sans-serif" font-size="11" fill="#243c35">Browser</text>
+<line x1="75" y1="143" x2="75" y2="610" stroke="#496158" stroke-dasharray="4 3"/>
+<rect x="180" y="105" width="130" height="38" fill="#f5f7f2" stroke="#bfcdbf"/>
+<text x="185" y="129" font-family="Arial, sans-serif" font-size="11" fill="#243c35">URL + middleware</text>
+<line x1="245" y1="143" x2="245" y2="610" stroke="#496158" stroke-dasharray="4 3"/>
+<rect x="360" y="105" width="130" height="38" fill="#f5f7f2" stroke="#bfcdbf"/>
+<text x="365" y="129" font-family="Arial, sans-serif" font-size="11" fill="#243c35">View</text>
+<line x1="425" y1="143" x2="425" y2="610" stroke="#496158" stroke-dasharray="4 3"/>
+<rect x="560" y="105" width="130" height="38" fill="#f5f7f2" stroke="#bfcdbf"/>
+<text x="565" y="129" font-family="Arial, sans-serif" font-size="11" fill="#243c35">Form / template</text>
+<line x1="625" y1="143" x2="625" y2="610" stroke="#496158" stroke-dasharray="4 3"/>
+<rect x="800" y="105" width="130" height="38" fill="#f5f7f2" stroke="#bfcdbf"/>
+<text x="805" y="129" font-family="Arial, sans-serif" font-size="11" fill="#243c35">Note ORM / SQLite</text>
+<line x1="865" y1="143" x2="865" y2="610" stroke="#496158" stroke-dasharray="4 3"/>
+<line x1="75" y1="175" x2="245" y2="175" stroke="#496158"/>
+<line x1="245" y1="175" x2="237.7964231811786" y2="171.52027572711015" stroke="#496158"/>
+<line x1="245" y1="175" x2="237.7964231811786" y2="178.47972427288985" stroke="#496158"/>
+<text x="82" y="168" font-family="Arial, sans-serif" font-size="11" fill="#243c35">POST new / edit + CSRF token</text>
+<line x1="245" y1="215" x2="425" y2="215" stroke="#496158"/>
+<line x1="425" y1="215" x2="417.79642318117857" y2="211.52027572711015" stroke="#496158"/>
+<line x1="425" y1="215" x2="417.79642318117857" y2="218.47972427288985" stroke="#496158"/>
+<text x="252" y="208" font-family="Arial, sans-serif" font-size="11" fill="#243c35">CSRF accepted -&gt; create / update</text>
+<line x1="425" y1="255" x2="865" y2="255" stroke="#496158"/>
+<line x1="865" y1="255" x2="857.7964231811786" y2="251.52027572711015" stroke="#496158"/>
+<line x1="865" y1="255" x2="857.7964231811786" y2="258.4797242728898" stroke="#496158"/>
+<text x="432" y="248" font-family="Arial, sans-serif" font-size="11" fill="#243c35">edit only: get_object_or_404(Note, pk)</text>
+<line x1="865" y1="290" x2="425" y2="290" stroke="#496158" stroke-dasharray="4 3"/>
+<line x1="425" y1="290" x2="432.20357681882143" y2="293.4797242728898" stroke="#496158"/>
+<line x1="425" y1="290" x2="432.20357681882143" y2="286.5202757271102" stroke="#496158"/>
+<text x="432" y="283" font-family="Arial, sans-serif" font-size="11" fill="#243c35">existing note (edit only)</text>
+<line x1="425" y1="330" x2="625" y2="330" stroke="#496158"/>
+<line x1="625" y1="330" x2="617.7964231811786" y2="326.5202757271102" stroke="#496158"/>
+<line x1="625" y1="330" x2="617.7964231811786" y2="333.4797242728898" stroke="#496158"/>
+<text x="432" y="323" font-family="Arial, sans-serif" font-size="11" fill="#243c35">NoteForm(POST, instance for edit)</text>
+<line x1="425" y1="365" x2="625" y2="365" stroke="#496158"/>
+<line x1="625" y1="365" x2="617.7964231811786" y2="361.5202757271102" stroke="#496158"/>
+<line x1="625" y1="365" x2="617.7964231811786" y2="368.4797242728898" stroke="#496158"/>
+<text x="432" y="358" font-family="Arial, sans-serif" font-size="11" fill="#243c35">is_valid()</text>
+<line x1="625" y1="400" x2="425" y2="400" stroke="#496158" stroke-dasharray="4 3"/>
+<line x1="425" y1="400" x2="432.20357681882143" y2="403.4797242728898" stroke="#496158"/>
+<line x1="425" y1="400" x2="432.20357681882143" y2="396.5202757271102" stroke="#496158"/>
+<text x="432" y="393" font-family="Arial, sans-serif" font-size="11" fill="#243c35">validation result</text>
+<rect x="40" y="415" width="910" height="195" fill="#f5f7f2" stroke="#bfcdbf"/>
+<text x="48" y="433" font-family="Arial, sans-serif" font-size="11" fill="#243c35">alt</text>
+<text x="100" y="433" font-family="Arial, sans-serif" font-size="11" fill="#243c35">[valid]</text>
+<line x1="75" y1="440" x2="75" y2="610" stroke="#496158" stroke-dasharray="4 3"/>
+<line x1="245" y1="440" x2="245" y2="610" stroke="#496158" stroke-dasharray="4 3"/>
+<line x1="425" y1="440" x2="425" y2="610" stroke="#496158" stroke-dasharray="4 3"/>
+<line x1="625" y1="440" x2="625" y2="610" stroke="#496158" stroke-dasharray="4 3"/>
+<line x1="865" y1="440" x2="865" y2="610" stroke="#496158" stroke-dasharray="4 3"/>
+<line x1="425" y1="462" x2="625" y2="462" stroke="#496158"/>
+<line x1="625" y1="462" x2="617.7964231811786" y2="458.5202757271102" stroke="#496158"/>
+<line x1="625" y1="462" x2="617.7964231811786" y2="465.4797242728898" stroke="#496158"/>
+<text x="432" y="455" font-family="Arial, sans-serif" font-size="11" fill="#243c35">form.save()</text>
+<line x1="625" y1="486" x2="865" y2="486" stroke="#496158"/>
+<line x1="865" y1="486" x2="857.7964231811786" y2="482.5202757271102" stroke="#496158"/>
+<line x1="865" y1="486" x2="857.7964231811786" y2="489.4797242728898" stroke="#496158"/>
+<text x="632" y="479" font-family="Arial, sans-serif" font-size="11" fill="#243c35">INSERT / UPDATE</text>
+<line x1="625" y1="510" x2="425" y2="510" stroke="#496158" stroke-dasharray="4 3"/>
+<line x1="425" y1="510" x2="432.20357681882143" y2="513.4797242728898" stroke="#496158"/>
+<line x1="425" y1="510" x2="432.20357681882143" y2="506.5202757271102" stroke="#496158"/>
+<text x="432" y="503" font-family="Arial, sans-serif" font-size="11" fill="#243c35">saved note</text>
+<line x1="425" y1="532" x2="75" y2="532" stroke="#496158" stroke-dasharray="4 3"/>
+<line x1="75" y1="532" x2="82.20357681882142" y2="535.4797242728898" stroke="#496158"/>
+<line x1="75" y1="532" x2="82.20357681882142" y2="528.5202757271102" stroke="#496158"/>
+<text x="82" y="525" font-family="Arial, sans-serif" font-size="11" fill="#243c35">302 redirect to detail</text>
+<line x1="40" y1="543" x2="950" y2="543" stroke="#496158" stroke-dasharray="4 3"/>
+<text x="48" y="560" font-family="Arial, sans-serif" font-size="11" fill="#243c35">[invalid]</text>
+<line x1="425" y1="576" x2="625" y2="576" stroke="#496158"/>
+<line x1="625" y1="576" x2="617.7964231811786" y2="572.5202757271102" stroke="#496158"/>
+<line x1="625" y1="576" x2="617.7964231811786" y2="579.4797242728898" stroke="#496158"/>
+<text x="432" y="569" font-family="Arial, sans-serif" font-size="11" fill="#243c35">render form with errors</text>
+<line x1="425" y1="601" x2="75" y2="601" stroke="#496158" stroke-dasharray="4 3"/>
+<line x1="75" y1="601" x2="82.20357681882142" y2="604.4797242728898" stroke="#496158"/>
+<line x1="75" y1="601" x2="82.20357681882142" y2="597.5202757271102" stroke="#496158"/>
+<text x="82" y="594" font-family="Arial, sans-serif" font-size="11" fill="#243c35">200 HTML; no database changes</text>
+<text x="40" y="649" font-family="Arial, sans-serif" font-size="12" fill="#243c35">Missing edit ID -&gt; 404. Missing/invalid CSRF -&gt; 403 before the view changes data.</text>
+<text x="40" y="673" font-family="Arial, sans-serif" font-size="12" fill="#243c35">After a valid save, the browser follows the redirect using the read sequence on page 1.</text>
+</svg>

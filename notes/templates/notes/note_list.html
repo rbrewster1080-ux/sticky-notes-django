@@ -1,0 +1,16 @@
+{% extends 'notes/base.html' %}
+{% block content %}
+<div class="intro"><p class="eyebrow">YOUR PERSONAL NOTICEBOARD</p><h1>A place for your thoughts.</h1><p>Keep an idea, make a plan, or leave yourself a little reminder.</p></div>
+<section class="grid" aria-label="Saved notes">
+{% for note in notes %}
+  <article class="card">
+    <p class="eyebrow">NOTE {{ note.pk }}</p>
+    <h2><a href="{% url 'notes:detail' note.pk %}">{{ note.title }}</a></h2>
+    <p class="preview">{{ note.content|truncatechars:180 }}</p>
+    <a class="read" href="{% url 'notes:detail' note.pk %}">Open note<span class="sr-only">: {{ note.title }}</span> →</a>
+  </article>
+{% empty %}
+  <div class="empty"><h2>Your board is ready.</h2><p>Create your first note to get started.</p><a href="{% url 'notes:create' %}">Write a note →</a></div>
+{% endfor %}
+</section>
+{% endblock %}

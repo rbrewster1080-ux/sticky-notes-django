@@ -1,0 +1,19 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}Sticky notes{% endblock %} | Little reminders</title>
+  <link rel="stylesheet" href="{% static 'notes/styles.css' %}">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header><nav aria-label="Main navigation">
+    <a class="brand" href="{% url 'notes:list' %}">Sticky notes<span>Little reminders. More headspace.</span></a>
+    <a class="button" href="{% url 'notes:create' %}">Create a note</a>
+  </nav></header>
+  <main id="main" tabindex="-1">{% block content %}{% endblock %}</main>
+  <footer>A small space for the things you want to remember.</footer>
+</body>
+</html>

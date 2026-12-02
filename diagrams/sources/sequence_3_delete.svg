@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="700" viewBox="0 0 1000 700">
+<rect x="0" y="0" width="1000" height="700" fill="#ffffff" stroke="#bfcdbf"/>
+<text x="35" y="40" font-family="Arial, sans-serif" font-size="23" fill="#243c35">Sticky notes | Sequence 3: delete</text>
+<text x="35" y="68" font-family="Arial, sans-serif" font-size="12" fill="#243c35">The confirmation page is read-only; cancellation follows a normal detail link.</text>
+<line x1="35" y1="85" x2="965" y2="85" stroke="#496158"/>
+<rect x="10" y="105" width="130" height="38" fill="#f5f7f2" stroke="#bfcdbf"/>
+<text x="15" y="129" font-family="Arial, sans-serif" font-size="11" fill="#243c35">Browser</text>
+<line x1="75" y1="143" x2="75" y2="610" stroke="#496158" stroke-dasharray="4 3"/>
+<rect x="180" y="105" width="130" height="38" fill="#f5f7f2" stroke="#bfcdbf"/>
+<text x="185" y="129" font-family="Arial, sans-serif" font-size="11" fill="#243c35">URL + middleware</text>
+<line x1="245" y1="143" x2="245" y2="610" stroke="#496158" stroke-dasharray="4 3"/>
+<rect x="360" y="105" width="130" height="38" fill="#f5f7f2" stroke="#bfcdbf"/>
+<text x="365" y="129" font-family="Arial, sans-serif" font-size="11" fill="#243c35">View</text>
+<line x1="425" y1="143" x2="425" y2="610" stroke="#496158" stroke-dasharray="4 3"/>
+<rect x="560" y="105" width="130" height="38" fill="#f5f7f2" stroke="#bfcdbf"/>
+<text x="565" y="129" font-family="Arial, sans-serif" font-size="11" fill="#243c35">Form / template</text>
+<line x1="625" y1="143" x2="625" y2="610" stroke="#496158" stroke-dasharray="4 3"/>
+<rect x="800" y="105" width="130" height="38" fill="#f5f7f2" stroke="#bfcdbf"/>
+<text x="805" y="129" font-family="Arial, sans-serif" font-size="11" fill="#243c35">Note ORM / SQLite</text>
+<line x1="865" y1="143" x2="865" y2="610" stroke="#496158" stroke-dasharray="4 3"/>
+<line x1="75" y1="175" x2="245" y2="175" stroke="#496158"/>
+<line x1="245" y1="175" x2="237.7964231811786" y2="171.52027572711015" stroke="#496158"/>
+<line x1="245" y1="175" x2="237.7964231811786" y2="178.47972427288985" stroke="#496158"/>
+<text x="82" y="168" font-family="Arial, sans-serif" font-size="11" fill="#243c35">GET /notes/&lt;id&gt;/delete/</text>
+<line x1="245" y1="215" x2="425" y2="215" stroke="#496158"/>
+<line x1="425" y1="215" x2="417.79642318117857" y2="211.52027572711015" stroke="#496158"/>
+<line x1="425" y1="215" x2="417.79642318117857" y2="218.47972427288985" stroke="#496158"/>
+<text x="252" y="208" font-family="Arial, sans-serif" font-size="11" fill="#243c35">note_delete</text>
+<line x1="425" y1="250" x2="865" y2="250" stroke="#496158"/>
+<line x1="865" y1="250" x2="857.7964231811786" y2="246.52027572711015" stroke="#496158"/>
+<line x1="865" y1="250" x2="857.7964231811786" y2="253.47972427288985" stroke="#496158"/>
+<text x="432" y="243" font-family="Arial, sans-serif" font-size="11" fill="#243c35">get_object_or_404(Note, pk)</text>
+<line x1="865" y1="285" x2="425" y2="285" stroke="#496158" stroke-dasharray="4 3"/>
+<line x1="425" y1="285" x2="432.20357681882143" y2="288.4797242728898" stroke="#496158"/>
+<line x1="425" y1="285" x2="432.20357681882143" y2="281.5202757271102" stroke="#496158"/>
+<text x="432" y="278" font-family="Arial, sans-serif" font-size="11" fill="#243c35">note</text>
+<line x1="425" y1="320" x2="625" y2="320" stroke="#496158"/>
+<line x1="625" y1="320" x2="617.7964231811786" y2="316.5202757271102" stroke="#496158"/>
+<line x1="625" y1="320" x2="617.7964231811786" y2="323.4797242728898" stroke="#496158"/>
+<text x="432" y="313" font-family="Arial, sans-serif" font-size="11" fill="#243c35">render confirmation with CSRF</text>
+<line x1="425" y1="355" x2="75" y2="355" stroke="#496158" stroke-dasharray="4 3"/>
+<line x1="75" y1="355" x2="82.20357681882142" y2="358.4797242728898" stroke="#496158"/>
+<line x1="75" y1="355" x2="82.20357681882142" y2="351.5202757271102" stroke="#496158"/>
+<text x="82" y="348" font-family="Arial, sans-serif" font-size="11" fill="#243c35">200 confirmation HTML</text>
+<line x1="75" y1="405" x2="245" y2="405" stroke="#496158"/>
+<line x1="245" y1="405" x2="237.7964231811786" y2="401.5202757271102" stroke="#496158"/>
+<line x1="245" y1="405" x2="237.7964231811786" y2="408.4797242728898" stroke="#496158"/>
+<text x="82" y="398" font-family="Arial, sans-serif" font-size="11" fill="#243c35">POST confirmation + CSRF</text>
+<line x1="245" y1="440" x2="425" y2="440" stroke="#496158"/>
+<line x1="425" y1="440" x2="417.79642318117857" y2="436.5202757271102" stroke="#496158"/>
+<line x1="425" y1="440" x2="417.79642318117857" y2="443.4797242728898" stroke="#496158"/>
+<text x="252" y="433" font-family="Arial, sans-serif" font-size="11" fill="#243c35">CSRF accepted -&gt; note_delete</text>
+<line x1="425" y1="475" x2="865" y2="475" stroke="#496158"/>
+<line x1="865" y1="475" x2="857.7964231811786" y2="471.5202757271102" stroke="#496158"/>
+<line x1="865" y1="475" x2="857.7964231811786" y2="478.4797242728898" stroke="#496158"/>
+<text x="432" y="468" font-family="Arial, sans-serif" font-size="11" fill="#243c35">lookup note, then note.delete()</text>
+<line x1="865" y1="510" x2="425" y2="510" stroke="#496158" stroke-dasharray="4 3"/>
+<line x1="425" y1="510" x2="432.20357681882143" y2="513.4797242728898" stroke="#496158"/>
+<line x1="425" y1="510" x2="432.20357681882143" y2="506.5202757271102" stroke="#496158"/>
+<text x="432" y="503" font-family="Arial, sans-serif" font-size="11" fill="#243c35">deletion completed</text>
+<line x1="425" y1="550" x2="75" y2="550" stroke="#496158" stroke-dasharray="4 3"/>
+<line x1="75" y1="550" x2="82.20357681882142" y2="553.4797242728898" stroke="#496158"/>
+<line x1="75" y1="550" x2="82.20357681882142" y2="546.5202757271102" stroke="#496158"/>
+<text x="82" y="543" font-family="Arial, sans-serif" font-size="11" fill="#243c35">302 redirect to list</text>
+<text x="40" y="625" font-family="Arial, sans-serif" font-size="12" fill="#243c35">Keep note -&gt; GET detail; no deletion. Unknown ID -&gt; 404. Unsupported methods -&gt; 405.</text>
+<text x="40" y="649" font-family="Arial, sans-serif" font-size="12" fill="#243c35">Missing/invalid CSRF -&gt; 403. The redirect triggers GET / to show the remaining notes.</text>
+</svg>

@@ -1,0 +1,7 @@
+{% extends 'notes/base.html' %}
+{% block title %}{{ note.title }}{% endblock %}
+{% block content %}
+<a href="{% url 'notes:list' %}">← All notes</a>
+<article class="sheet"><p class="eyebrow">NOTE {{ note.pk }}</p><h1>{{ note.title }}</h1><div class="note-content">{{ note.content|linebreaksbr }}</div></article>
+<div class="actions"><a class="button" href="{% url 'notes:update' note.pk %}">Edit note</a><a class="danger-link" href="{% url 'notes:delete' note.pk %}">Delete note</a></div>
+{% endblock %}

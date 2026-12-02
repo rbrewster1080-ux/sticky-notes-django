@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="700" viewBox="0 0 1000 700">
+<rect x="0" y="0" width="1000" height="700" fill="#ffffff" stroke="#bfcdbf"/>
+<text x="35" y="40" font-family="Arial, sans-serif" font-size="23" fill="#243c35">Sticky notes | Use case diagram</text>
+<text x="35" y="68" font-family="Arial, sans-serif" font-size="12" fill="#243c35">A local user manages notes. CRUD actions are inside the application boundary.</text>
+<line x1="35" y1="85" x2="965" y2="85" stroke="#496158"/>
+<rect x="300" y="110" width="610" height="480" fill="#f5f7f2" stroke="#bfcdbf"/>
+<text x="320" y="138" font-family="Arial, sans-serif" font-size="16" fill="#243c35">sticky_notes application</text>
+<ellipse cx="140.0" cy="280.0" rx="20.0" ry="20.0" fill="#fff0b8" stroke="#496158"/>
+<line x1="140" y1="300" x2="140" y2="365" stroke="#496158"/>
+<line x1="105" y1="325" x2="175" y2="325" stroke="#496158"/>
+<line x1="140" y1="365" x2="110" y2="405" stroke="#496158"/>
+<line x1="140" y1="365" x2="170" y2="405" stroke="#496158"/>
+<text x="118" y="435" font-family="Arial, sans-serif" font-size="15" fill="#243c35">User</text>
+<ellipse cx="635.0" cy="194.0" rx="165.0" ry="29.0" fill="#fff0b8" stroke="#496158"/>
+<text x="505" y="200" font-family="Arial, sans-serif" font-size="15" fill="#243c35">Create note (Create)</text>
+<line x1="175" y1="325" x2="470" y2="194" stroke="#496158"/>
+<ellipse cx="635.0" cy="272.0" rx="165.0" ry="29.0" fill="#fff0b8" stroke="#496158"/>
+<text x="505" y="278" font-family="Arial, sans-serif" font-size="15" fill="#243c35">List notes (Read)</text>
+<line x1="175" y1="325" x2="470" y2="272" stroke="#496158"/>
+<ellipse cx="635.0" cy="350.0" rx="165.0" ry="29.0" fill="#fff0b8" stroke="#496158"/>
+<text x="505" y="356" font-family="Arial, sans-serif" font-size="15" fill="#243c35">View one note (Read)</text>
+<line x1="175" y1="325" x2="470" y2="350" stroke="#496158"/>
+<ellipse cx="635.0" cy="428.0" rx="165.0" ry="29.0" fill="#fff0b8" stroke="#496158"/>
+<text x="505" y="434" font-family="Arial, sans-serif" font-size="15" fill="#243c35">Edit note (Update)</text>
+<line x1="175" y1="325" x2="470" y2="428" stroke="#496158"/>
+<ellipse cx="635.0" cy="506.0" rx="165.0" ry="29.0" fill="#fff0b8" stroke="#496158"/>
+<text x="505" y="512" font-family="Arial, sans-serif" font-size="15" fill="#243c35">Delete note (Delete)</text>
+<line x1="175" y1="325" x2="470" y2="506" stroke="#496158"/>
+<text x="40" y="630" font-family="Arial, sans-serif" font-size="13" fill="#243c35">Delete includes a confirmation page; only a submitted POST removes the note.</text>
+<text x="40" y="655" font-family="Arial, sans-serif" font-size="12" fill="#243c35">No login or ownership feature is implemented in this local coursework app.</text>
+</svg>
